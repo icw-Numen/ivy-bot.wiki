@@ -11,7 +11,7 @@ If you do plan to deploy a separate instance of her with the source code from th
 1. [Create a new Heroku account](https://signup.heroku.com/login) if you haven't already
 2. [Install the Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) if you haven't
 3. Open your command prompt/terminal
-4. Make sure that you're able to run ```heroku```. If it doesn't seem to run, add the path to the Heroku CLI's bin folder to your Operating System's "Path" environment variable.
+4. Make sure that you're able to run ```heroku``` on your terminal. If it doesn't seem to run, add the path to the Heroku CLI's bin folder to your Operating System's "Path" environment variable.
 5. Type ```heroku login``` to log in to Heroku
 6. Type ```heroku [your name of choice here]```. This will create a new Heroku app. Anything should work as long is it's available
 7. [Open Discord's developers' documentation page](https://discordapp.com/developers/docs/intro)
