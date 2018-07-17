@@ -3,4 +3,4 @@
    - [Adding Ivy to your server](https://github.com/icw-Numen/ivy-bot/wiki/Adding-Ivy-to-your-server)
    - [Deploying a separate instance of maid bot Ivy](https://github.com/icw-Numen/ivy-bot/wiki/Deploying-a-separate-instance-of-maid-bot-Ivy)
    - [Some cool things you can do with Ivy](https://github.com/icw-Numen/ivy-bot/wiki/Some-cool-things-you-can-do-with-Ivy)
-     - [Using custom lists](https://github.com/icw-Numen/ivy-bot/wiki/Making-use-of-custom-lists)
+     - [Custom lists](https://github.com/icw-Numen/ivy-bot/wiki/Custom-lists)
