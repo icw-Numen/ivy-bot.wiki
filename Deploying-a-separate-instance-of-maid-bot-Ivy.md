@@ -33,5 +33,5 @@ Also, create a new user on this db to fill in the [user_here] and [user_password
 21. Type ```git clone https://github.com/icw-Numen/ivy-bot.git```. You should now have her source code downloaded to your PC now
 22. Type ```cd ivy-bot``` to access your local clone of the repository you just downloaded
 23. Type ```git push heroku master```. This should deploy the bot. (If you ever get disconnected, just repeat step 5., 22., and 23.)
-24. To invite it to your server, copy the Client ID from your Discord app on ["My Apps" page](https://discordapp.com/developers/docs/intro) and then add to your server by clicking [this link](https://finitereality.github.io/permissions-calculator/?v=0), setting the admin/moderation permissions, pasting the Client ID, and then clicking on "ADD"
+24. To invite it to your server, open your Discord app's ["My Apps" page](https://discordapp.com/developers/docs/intro), click on "Generate OAuth2 URL" (just check Administrator and then copy the URL), and then add to your server by visiting the URL you just copied (Select your server fromthe drop-down menu, then click on "Authorize")
 25. The bot should now be on your server. Whew!
