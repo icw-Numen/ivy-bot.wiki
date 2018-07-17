@@ -25,7 +25,8 @@ If you do plan to deploy a separate instance of her with the source code from th
 15. Go back to the Heroku app's "Settings" and create a new Config Var named "OWNERID" with the ID you just copied as its value
 16. Login to your mLab account, create a new MongoDB deployment. Select AWS and the free plan.
 17. CLick on the newly created deployment, copy the URI on the page that looks like 
-"mongodb://[user here]:[user password here]@[something].mlab.com:[port here]/[db name here]". Also, create a new user on this db to fill in the [user_here] and [user_password] fields.
+```mongodb://[user here]:[user password here]@[something].mlab.com:[port here]/[db name here]```. 
+Also, create a new user on this db to fill in the [user_here] and [user_password] fields.
 18. Go back to the Heroku "Settings page" and create a new Config Var named "MONGODB_URI" with the URI you just copied as its value
 19. Now, go back to your command prompt/terminal
 20. Type ```cd <folder/directory here>``` to change your current directory to wherever you want to save her source code to
