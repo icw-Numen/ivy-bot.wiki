@@ -11,4 +11,3 @@ Welcome to the command list index! To see command details, please choose a categ
   - [Meme Commands](https://github.com/icw-Numen/ivy-bot#meme-commands)
   - [Developer Commands](https://github.com/icw-Numen/ivy-bot#developer-commands)
   - [Lewd Commands](https://github.com/icw-Numen/ivy-bot#lewd-commands)
-- [Adding Ivy to your server](https://github.com/icw-Numen/ivy-bot/blob/master/README.md#adding-ivy-to-your-server)
