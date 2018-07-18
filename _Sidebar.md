@@ -1,5 +1,6 @@
 - [Home](https://github.com/icw-Numen/ivy-bot/wiki)
 - [Prefixes](https://github.com/icw-Numen/ivy-bot/wiki/Prefixes)
+- [Commands](https://github.com/icw-Numen/ivy-bot/wiki/Commands)
 - [Adding Ivy to your server](https://github.com/icw-Numen/ivy-bot/wiki/Adding-Ivy-to-your-server)
 - [Some cool things you can do with Ivy](https://github.com/icw-Numen/ivy-bot/wiki/Some-cool-things-you-can-do-with-Ivy)
   - [Custom lists](https://github.com/icw-Numen/ivy-bot/wiki/Custom-lists)
