@@ -5,3 +5,6 @@ In this wiki, I'll go through the maid bot Ivy's features and commands, how to u
 Also, if you're going to look at her source code, please bear with my atrocious coding style. The bot's practically done, but refactoring some code is still a ~~permanent~~ work in progress. I'm still sort of new to Javascript or app development/deployment in general, I guess.
 
 .env file not included in GitHub repository for obvious reasons.
+
+
+_Note: For now, the wiki might look like a carbon-copy of her official page, but I promise I'll put more meaniful comments soon._
