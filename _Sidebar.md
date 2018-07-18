@@ -1,6 +1,6 @@
 - [Home](https://github.com/icw-Numen/ivy-bot/wiki)
-- [Prefixes](https://github.com/icw-Numen/ivy-bot/wiki/Prefixes)
 - [Features](https://github.com/icw-Numen/ivy-bot/wiki/Features)
+- [Prefixes](https://github.com/icw-Numen/ivy-bot/wiki/Prefixes)
 - [Commands](https://github.com/icw-Numen/ivy-bot/wiki/Commands)
   - [Bot Commands](https://github.com/icw-Numen/ivy-bot#bot-commands)
   - [Useful Commands](https://github.com/icw-Numen/ivy-bot#useful-commands)
