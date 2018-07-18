@@ -1,4 +1,4 @@
-To make Ivy as practical and fun to use as possible, I took my time to get her to have these features:
+To make Ivy as practical, attractive, and fun to use as possible, I took my time to get her to have these features:
 
 - Online 24/7
 - Three prefixes
