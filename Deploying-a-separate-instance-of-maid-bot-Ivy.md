@@ -28,10 +28,13 @@ If you do plan to deploy a separate instance of her with the source code from th
 ```mongodb://[user here]:[user password here]@[something].mlab.com:[port here]/[db name here]```. 
 Also, create a new user on this db to fill in the [user_here] and [user_password] fields.
 18. Go back to the Heroku "Settings page" and create a new Config Var named "MONGODB_URI" with the URI you just copied as its value
-19. Now, go back to your command prompt/terminal
-20. Type ```cd <folder/directory here>``` to change your current directory to wherever you want to save her source code to
-21. Type ```git clone https://github.com/icw-Numen/ivy-bot.git```. You should now have her source code downloaded to your PC now
-22. Type ```cd ivy-bot``` to access your local clone of the repository you just downloaded
-23. Type ```git push heroku master```. This should deploy the bot. (If you ever get disconnected, just repeat step 5., 22., and 23.)
-24. To invite it to your server, open your Discord app's ["My Apps" page](https://discordapp.com/developers/docs/intro), click on "Generate OAuth2 URL" (just check Administrator and then copy the URL), and then add to your server by visiting the URL you just copied (Select your server fromthe drop-down menu, then click on "Authorize")
-25. The bot should now be on your server. Whew!
+19. [Open your Google API credentials page](https://console.developers.google.com/apis/) (you can find it by clicking on the key icon)
+20. Click on "Create crendentials" and copy the key
+21. Go back to Heroku and create a new Config Var named "YOUTUBEAPIKEY" and set its value with the key you just copied
+22. Now, go back to your command prompt/terminal
+23. Type ```cd <folder/directory here>``` to change your current directory to wherever you want to save her source code to
+24. Type ```git clone https://github.com/icw-Numen/ivy-bot.git```. You should now have her source code downloaded to your PC now
+25. Type ```cd ivy-bot``` to access your local clone of the repository you just downloaded
+26. Type ```git push heroku master```. This should deploy the bot. (If you ever get disconnected, just repeat step 5., 25., and 26.)
+27. To invite it to your server, open your Discord app's ["My Apps" page](https://discordapp.com/developers/docs/intro), click on "Generate OAuth2 URL" (just check Administrator and then copy the URL), and then add to your server by visiting the URL you just copied (Select your server fromthe drop-down menu, then click on "Authorize")
+28. The bot should now be on your server. Whew!
