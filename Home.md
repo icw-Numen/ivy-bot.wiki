@@ -7,4 +7,4 @@ Also, if you're going to look at her source code, please bear with my atrocious 
 .env file not included in GitHub repository for obvious reasons.
 
 
-_Note: For now, the wiki might look like a carbon-copy of her official page, but I promise I'll put more meaniful comments soon._
+_Note: For now, the wiki might look like a carbon copy of her official page, but I promise I'll put more meaniful comments soon._
