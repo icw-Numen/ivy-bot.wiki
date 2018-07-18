@@ -28,8 +28,8 @@ If you do plan to deploy a separate instance of her with the source code from th
 ```mongodb://[user here]:[user password here]@[something].mlab.com:[port here]/[db name here]```. 
 Also, create a new user on this db to fill in the [user_here] and [user_password] fields.
 18. Go back to the Heroku "Settings page" and create a new Config Var named "MONGODB_URI" with the URI you just copied as its value
-19. [Open your Google API credentials page](https://console.developers.google.com/apis/) (you can find it by clicking on the key icon)
-20. Click on "Create crendentials" and copy the key
+19. [Open your Google API app's "Credentials" page](https://console.developers.google.com/apis/) (you can find it by clicking on the key icon on the left)
+20. Click on "Create crendentials" and copy the key. Then, click on "Library". Scroll down and enable the YouTube Data API
 21. Go back to Heroku and create a new Config Var named "YOUTUBEAPIKEY" and set its value with the key you just copied
 22. Now, go back to your command prompt/terminal
 23. Type ```cd <folder/directory here>``` to change your current directory to wherever you want to save her source code to
