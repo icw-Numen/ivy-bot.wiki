@@ -6,6 +6,7 @@ If you do plan to deploy a separate instance of her with the source code from th
 1. [A Heroku account](https://signup.heroku.com/login)
 2. [A mLab account](https://mlab.com/signup/)
 3. A Discord account (so you can access the ["My Apps" page here](https://discordapp.com/developers/docs/intro))
+4. [A Google account for its API](https://console.developers.google.com/apis/)
 
 ## Now follow this (yes, I know this looks intimidating, but it's not too complicated):
 1. [Create a new Heroku account](https://signup.heroku.com/login) if you haven't already
