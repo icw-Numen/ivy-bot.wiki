@@ -13,6 +13,7 @@
   - [Developer Commands](https://github.com/icw-Numen/ivy-bot#developer-commands)
   - [Lewd Commands](https://github.com/icw-Numen/ivy-bot#lewd-commands)
 - [Adding Ivy to your server](https://github.com/icw-Numen/ivy-bot/wiki/Adding-Ivy-to-your-server)
+- [Donations](https://github.com/icw-Numen/ivy-bot/wiki/Donations)
 - [Some cool things you can do with Ivy](https://github.com/icw-Numen/ivy-bot/wiki/Some-cool-things-you-can-do-with-Ivy)
   - [Custom lists](https://github.com/icw-Numen/ivy-bot/wiki/Custom-lists)
 - [Deploying a separate instance of maid bot Ivy](https://github.com/icw-Numen/ivy-bot/wiki/Deploying-a-separate-instance-of-maid-bot-Ivy)
